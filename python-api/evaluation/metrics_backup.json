@@ -1,0 +1,298 @@
+[
+    {
+        "Rasio train:test":"6:4",
+        "Model":"SVM + IG",
+        "CV macro F1":0.9062400994,
+        "Test accuracy":0.9150769231,
+        "Test macro F1":0.9142137735,
+        "Test weighted F1":0.9149180612,
+        "Waktu proses (detik)":1681.2495169,
+        "Best parameters":{
+            "ig__k":3000,
+            "model__C":1,
+            "model__class_weight":null,
+            "model__dual":"auto",
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"6:4",
+        "Model":"SVM tanpa IG",
+        "CV macro F1":0.9347269836,
+        "Test accuracy":0.9501538462,
+        "Test macro F1":0.9498618988,
+        "Test weighted F1":0.9501750359,
+        "Waktu proses (detik)":4.4453152,
+        "Best parameters":{
+            "model__C":1,
+            "model__class_weight":null,
+            "model__dual":"auto",
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"6:4",
+        "Model":"CNB + IG",
+        "CV macro F1":0.9014137328,
+        "Test accuracy":0.9132307692,
+        "Test macro F1":0.9122476438,
+        "Test weighted F1":0.9130078512,
+        "Waktu proses (detik)":4494.2770333,
+        "Best parameters":{
+            "ig__k":3000,
+            "model__alpha":0.1,
+            "model__fit_prior":true,
+            "model__norm":false,
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"6:4",
+        "Model":"CNB tanpa IG",
+        "CV macro F1":0.9168548149,
+        "Test accuracy":0.9378461538,
+        "Test macro F1":0.9370913332,
+        "Test weighted F1":0.9376553284,
+        "Waktu proses (detik)":9.9734252,
+        "Best parameters":{
+            "model__alpha":0.1,
+            "model__fit_prior":true,
+            "model__norm":false,
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"7:3",
+        "Model":"SVM + IG",
+        "CV macro F1":0.9155775276,
+        "Test accuracy":0.9228876128,
+        "Test macro F1":0.9220414306,
+        "Test weighted F1":0.9227010529,
+        "Waktu proses (detik)":2080.5989397,
+        "Best parameters":{
+            "ig__k":3000,
+            "model__C":1,
+            "model__class_weight":null,
+            "model__dual":"auto",
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"7:3",
+        "Model":"SVM tanpa IG",
+        "CV macro F1":0.9433720629,
+        "Test accuracy":0.9524200164,
+        "Test macro F1":0.9521414569,
+        "Test weighted F1":0.952437988,
+        "Waktu proses (detik)":5.1269036,
+        "Best parameters":{
+            "model__C":1,
+            "model__class_weight":null,
+            "model__dual":"auto",
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"7:3",
+        "Model":"CNB + IG",
+        "CV macro F1":0.912451233,
+        "Test accuracy":0.9155045119,
+        "Test macro F1":0.9144395267,
+        "Test weighted F1":0.9152147733,
+        "Waktu proses (detik)":5523.6373667,
+        "Best parameters":{
+            "ig__k":3000,
+            "model__alpha":0.1,
+            "model__fit_prior":true,
+            "model__norm":false,
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"7:3",
+        "Model":"CNB tanpa IG",
+        "CV macro F1":0.9254302673,
+        "Test accuracy":0.9401148482,
+        "Test macro F1":0.9394043187,
+        "Test weighted F1":0.9399372159,
+        "Waktu proses (detik)":11.4426768,
+        "Best parameters":{
+            "model__alpha":0.01,
+            "model__fit_prior":true,
+            "model__norm":false,
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"8:2",
+        "Model":"SVM + IG",
+        "CV macro F1":0.923578092,
+        "Test accuracy":0.9274292743,
+        "Test macro F1":0.927153746,
+        "Test weighted F1":0.9275229539,
+        "Waktu proses (detik)":2464.8583357,
+        "Best parameters":{
+            "ig__k":3000,
+            "model__C":1,
+            "model__class_weight":null,
+            "model__dual":"auto",
+            "tfidf__ngram_range":[
+                1,
+                1
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"8:2",
+        "Model":"SVM tanpa IG",
+        "CV macro F1":0.9486082286,
+        "Test accuracy":0.9643296433,
+        "Test macro F1":0.9641209815,
+        "Test weighted F1":0.9643464709,
+        "Waktu proses (detik)":5.7846483,
+        "Best parameters":{
+            "model__C":1,
+            "model__class_weight":"balanced",
+            "model__dual":"auto",
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"8:2",
+        "Model":"CNB + IG",
+        "CV macro F1":0.9116116451,
+        "Test accuracy":0.9225092251,
+        "Test macro F1":0.9215478143,
+        "Test weighted F1":0.9222635312,
+        "Waktu proses (detik)":6585.4974006,
+        "Best parameters":{
+            "ig__k":3000,
+            "model__alpha":0.1,
+            "model__fit_prior":true,
+            "model__norm":false,
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"8:2",
+        "Model":"CNB tanpa IG",
+        "CV macro F1":0.9304305811,
+        "Test accuracy":0.9421894219,
+        "Test macro F1":0.9413719615,
+        "Test weighted F1":0.9419424807,
+        "Waktu proses (detik)":13.0962007,
+        "Best parameters":{
+            "model__alpha":0.1,
+            "model__fit_prior":true,
+            "model__norm":true,
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"9:1",
+        "Model":"SVM + IG",
+        "CV macro F1":0.9279086166,
+        "Test accuracy":0.9434889435,
+        "Test macro F1":0.9432917558,
+        "Test weighted F1":0.9435628889,
+        "Waktu proses (detik)":2929.4735558,
+        "Best parameters":{
+            "ig__k":3000,
+            "model__C":1,
+            "model__class_weight":null,
+            "model__dual":"auto",
+            "tfidf__ngram_range":[
+                1,
+                1
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"9:1",
+        "Model":"SVM tanpa IG",
+        "CV macro F1":0.9592484888,
+        "Test accuracy":0.972972973,
+        "Test macro F1":0.9728444485,
+        "Test weighted F1":0.9729959238,
+        "Waktu proses (detik)":6.3219832,
+        "Best parameters":{
+            "model__C":1,
+            "model__class_weight":"balanced",
+            "model__dual":"auto",
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"9:1",
+        "Model":"CNB + IG",
+        "CV macro F1":0.9164893222,
+        "Test accuracy":0.9312039312,
+        "Test macro F1":0.9302741067,
+        "Test weighted F1":0.9309269622,
+        "Waktu proses (detik)":9467.0584557,
+        "Best parameters":{
+            "ig__k":3000,
+            "model__alpha":1.0,
+            "model__fit_prior":true,
+            "model__norm":false,
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "Rasio train:test":"9:1",
+        "Model":"CNB tanpa IG",
+        "CV macro F1":0.9327035453,
+        "Test accuracy":0.9508599509,
+        "Test macro F1":0.9503052503,
+        "Test weighted F1":0.9507309507,
+        "Waktu proses (detik)":15.2330155,
+        "Best parameters":{
+            "model__alpha":1.0,
+            "model__fit_prior":true,
+            "model__norm":false,
+            "tfidf__ngram_range":[
+                1,
+                2
+            ]
+        }
+    }
+]

@@ -1,0 +1,1162 @@
+[
+  {
+    "Rasio train:test": "6:4",
+    "Model": "SVM + IG",
+    "CV macro F1": 0.90624,
+    "Test accuracy": 0.9150769230769231,
+    "Test macro F1": 0.9142137735381338,
+    "Test weighted F1": 0.9149180611986183,
+    "Waktu proses (detik)": 1700.835212,
+    "Best parameters": {
+      "ig__k": 3000,
+      "model__C": 1,
+      "model__class_weight": null,
+      "model__dual": "auto",
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        825,
+        54
+      ],
+      [
+        84,
+        662
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.9075907590759076,
+        "recall": 0.9385665529010239,
+        "f1-score": 0.9228187919463087,
+        "support": 879.0
+      },
+      "positive": {
+        "precision": 0.9245810055865922,
+        "recall": 0.8873994638069705,
+        "f1-score": 0.905608755129959,
+        "support": 746.0
+      },
+      "accuracy": 0.9150769230769231,
+      "macro avg": {
+        "precision": 0.9160858823312499,
+        "recall": 0.9129830083539971,
+        "f1-score": 0.9142137735381338,
+        "support": 1625.0
+      },
+      "weighted avg": {
+        "precision": 0.9153905891663511,
+        "recall": 0.9150769230769231,
+        "f1-score": 0.9149180611986183,
+        "support": 1625.0
+      }
+    },
+    "Training size": 2436,
+    "Testing size": 1625,
+    "TF-IDF features": 5990,
+    "Selected features": 3000,
+    "CV fold scores": [
+      0.92,
+      0.92,
+      0.91,
+      0.9,
+      0.88
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "6:4",
+    "Model": "SVM tanpa IG",
+    "CV macro F1": 0.934727,
+    "Test accuracy": 0.9501538461538461,
+    "Test macro F1": 0.9498618988141696,
+    "Test weighted F1": 0.9501750358801129,
+    "Waktu proses (detik)": 4.490894,
+    "Best parameters": {
+      "model__C": 1,
+      "model__class_weight": null,
+      "model__dual": "auto",
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        834,
+        45
+      ],
+      [
+        36,
+        710
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.9586206896551724,
+        "recall": 0.9488054607508533,
+        "f1-score": 0.9536878216123499,
+        "support": 879.0
+      },
+      "positive": {
+        "precision": 0.9403973509933775,
+        "recall": 0.9517426273458445,
+        "f1-score": 0.9460359760159893,
+        "support": 746.0
+      },
+      "accuracy": 0.9501538461538461,
+      "macro avg": {
+        "precision": 0.949509020324275,
+        "recall": 0.9502740440483488,
+        "f1-score": 0.9498618988141696,
+        "support": 1625.0
+      },
+      "weighted avg": {
+        "precision": 0.950254775414127,
+        "recall": 0.9501538461538461,
+        "f1-score": 0.9501750358801129,
+        "support": 1625.0
+      }
+    },
+    "Training size": 2436,
+    "Testing size": 1625,
+    "TF-IDF features": 5990,
+    "Selected features": 5990,
+    "CV fold scores": [
+      0.94,
+      0.95,
+      0.94,
+      0.92,
+      0.92
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "6:4",
+    "Model": "CNB + IG",
+    "CV macro F1": 0.901414,
+    "Test accuracy": 0.9132307692307692,
+    "Test macro F1": 0.9122476437558813,
+    "Test weighted F1": 0.9130078512451842,
+    "Waktu proses (detik)": 4643.65118,
+    "Best parameters": {
+      "ig__k": 3000,
+      "model__alpha": 0.1,
+      "model__fit_prior": true,
+      "model__norm": false,
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        828,
+        51
+      ],
+      [
+        90,
+        656
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.9019607843137255,
+        "recall": 0.9419795221843004,
+        "f1-score": 0.9215358931552587,
+        "support": 879.0
+      },
+      "positive": {
+        "precision": 0.9278642149929278,
+        "recall": 0.8793565683646113,
+        "f1-score": 0.9029593943565037,
+        "support": 746.0
+      },
+      "accuracy": 0.9132307692307692,
+      "macro avg": {
+        "precision": 0.9149124996533267,
+        "recall": 0.9106680452744558,
+        "f1-score": 0.9122476437558813,
+        "support": 1625.0
+      },
+      "weighted avg": {
+        "precision": 0.9138524515670702,
+        "recall": 0.9132307692307692,
+        "f1-score": 0.9130078512451842,
+        "support": 1625.0
+      }
+    },
+    "Training size": 2436,
+    "Testing size": 1625,
+    "TF-IDF features": 5990,
+    "Selected features": 3000,
+    "CV fold scores": [
+      0.91,
+      0.89,
+      0.9,
+      0.91,
+      0.89
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "6:4",
+    "Model": "CNB tanpa IG",
+    "CV macro F1": 0.916855,
+    "Test accuracy": 0.9378461538461539,
+    "Test macro F1": 0.9370913332267767,
+    "Test weighted F1": 0.9376553284086708,
+    "Waktu proses (detik)": 9.979158,
+    "Best parameters": {
+      "model__alpha": 0.1,
+      "model__fit_prior": true,
+      "model__norm": false,
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        851,
+        28
+      ],
+      [
+        73,
+        673
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.920995670995671,
+        "recall": 0.9681456200227532,
+        "f1-score": 0.9439822518025514,
+        "support": 879.0
+      },
+      "positive": {
+        "precision": 0.9600570613409415,
+        "recall": 0.9021447721179625,
+        "f1-score": 0.9302004146510021,
+        "support": 746.0
+      },
+      "accuracy": 0.9378461538461539,
+      "macro avg": {
+        "precision": 0.9405263661683063,
+        "recall": 0.9351451960703578,
+        "f1-score": 0.9370913332267767,
+        "support": 1625.0
+      },
+      "weighted avg": {
+        "precision": 0.9389278538864844,
+        "recall": 0.9378461538461539,
+        "f1-score": 0.9376553284086708,
+        "support": 1625.0
+      }
+    },
+    "Training size": 2436,
+    "Testing size": 1625,
+    "TF-IDF features": 5990,
+    "Selected features": 5990,
+    "CV fold scores": [
+      0.93,
+      0.92,
+      0.91,
+      0.93,
+      0.9
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "7:3",
+    "Model": "SVM + IG",
+    "CV macro F1": 0.915578,
+    "Test accuracy": 0.9228876127973749,
+    "Test macro F1": 0.9220414305852642,
+    "Test weighted F1": 0.9227010529395868,
+    "Waktu proses (detik)": 2109.145863,
+    "Best parameters": {
+      "ig__k": 3000,
+      "model__C": 1,
+      "model__class_weight": null,
+      "model__dual": "auto",
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        626,
+        33
+      ],
+      [
+        61,
+        499
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.9112081513828238,
+        "recall": 0.9499241274658573,
+        "f1-score": 0.9301634472511144,
+        "support": 659.0
+      },
+      "positive": {
+        "precision": 0.9379699248120301,
+        "recall": 0.8910714285714286,
+        "f1-score": 0.9139194139194139,
+        "support": 560.0
+      },
+      "accuracy": 0.9228876127973749,
+      "macro avg": {
+        "precision": 0.924589038097427,
+        "recall": 0.920497778018643,
+        "f1-score": 0.9220414305852642,
+        "support": 1219.0
+      },
+      "weighted avg": {
+        "precision": 0.9235023212928777,
+        "recall": 0.9228876127973749,
+        "f1-score": 0.9227010529395868,
+        "support": 1219.0
+      }
+    },
+    "Training size": 2842,
+    "Testing size": 1219,
+    "TF-IDF features": 6725,
+    "Selected features": 3000,
+    "CV fold scores": [
+      0.92,
+      0.91,
+      0.91,
+      0.92,
+      0.92
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "7:3",
+    "Model": "SVM tanpa IG",
+    "CV macro F1": 0.943372,
+    "Test accuracy": 0.9524200164068909,
+    "Test macro F1": 0.9521414569163453,
+    "Test weighted F1": 0.9524379879869261,
+    "Waktu proses (detik)": 5.204596,
+    "Best parameters": {
+      "model__C": 1,
+      "model__class_weight": null,
+      "model__dual": "auto",
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        627,
+        32
+      ],
+      [
+        26,
+        534
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.9601837672281777,
+        "recall": 0.9514415781487102,
+        "f1-score": 0.9557926829268293,
+        "support": 659.0
+      },
+      "positive": {
+        "precision": 0.9434628975265018,
+        "recall": 0.9535714285714286,
+        "f1-score": 0.9484902309058615,
+        "support": 560.0
+      },
+      "accuracy": 0.9524200164068909,
+      "macro avg": {
+        "precision": 0.9518233323773397,
+        "recall": 0.9525065033600695,
+        "f1-score": 0.9521414569163453,
+        "support": 1219.0
+      },
+      "weighted avg": {
+        "precision": 0.9525023176523462,
+        "recall": 0.9524200164068909,
+        "f1-score": 0.9524379879869261,
+        "support": 1219.0
+      }
+    },
+    "Training size": 2842,
+    "Testing size": 1219,
+    "TF-IDF features": 6725,
+    "Selected features": 6725,
+    "CV fold scores": [
+      0.95,
+      0.93,
+      0.93,
+      0.96,
+      0.95
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "7:3",
+    "Model": "CNB + IG",
+    "CV macro F1": 0.912451,
+    "Test accuracy": 0.9155045118949959,
+    "Test macro F1": 0.9144395266667349,
+    "Test weighted F1": 0.915214773266719,
+    "Waktu proses (detik)": 5623.451072,
+    "Best parameters": {
+      "ig__k": 3000,
+      "model__alpha": 0.1,
+      "model__fit_prior": true,
+      "model__norm": false,
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        626,
+        33
+      ],
+      [
+        70,
+        490
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.8994252873563219,
+        "recall": 0.9499241274658573,
+        "f1-score": 0.9239852398523986,
+        "support": 659.0
+      },
+      "positive": {
+        "precision": 0.9369024856596558,
+        "recall": 0.875,
+        "f1-score": 0.9048938134810711,
+        "support": 560.0
+      },
+      "accuracy": 0.9155045118949959,
+      "macro avg": {
+        "precision": 0.9181638865079889,
+        "recall": 0.9124620637329286,
+        "f1-score": 0.9144395266667349,
+        "support": 1219.0
+      },
+      "weighted avg": {
+        "precision": 0.9166420478566231,
+        "recall": 0.9155045118949959,
+        "f1-score": 0.915214773266719,
+        "support": 1219.0
+      }
+    },
+    "Training size": 2842,
+    "Testing size": 1219,
+    "TF-IDF features": 6725,
+    "Selected features": 3000,
+    "CV fold scores": [
+      0.92,
+      0.91,
+      0.9,
+      0.91,
+      0.92
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "7:3",
+    "Model": "CNB tanpa IG",
+    "CV macro F1": 0.92543,
+    "Test accuracy": 0.9401148482362592,
+    "Test macro F1": 0.9394043187199232,
+    "Test weighted F1": 0.9399372158571753,
+    "Waktu proses (detik)": 11.678921,
+    "Best parameters": {
+      "model__alpha": 0.01,
+      "model__fit_prior": true,
+      "model__norm": false,
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        639,
+        20
+      ],
+      [
+        53,
+        507
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.9234104046242775,
+        "recall": 0.9696509863429439,
+        "f1-score": 0.9459659511472983,
+        "support": 659.0
+      },
+      "positive": {
+        "precision": 0.9620493358633776,
+        "recall": 0.9053571428571429,
+        "f1-score": 0.9328426862925483,
+        "support": 560.0
+      },
+      "accuracy": 0.9401148482362592,
+      "macro avg": {
+        "precision": 0.9427298702438276,
+        "recall": 0.9375040646000434,
+        "f1-score": 0.9394043187199232,
+        "support": 1219.0
+      },
+      "weighted avg": {
+        "precision": 0.9411608570392865,
+        "recall": 0.9401148482362592,
+        "f1-score": 0.9399372158571753,
+        "support": 1219.0
+      }
+    },
+    "Training size": 2842,
+    "Testing size": 1219,
+    "TF-IDF features": 6725,
+    "Selected features": 6725,
+    "CV fold scores": [
+      0.93,
+      0.92,
+      0.92,
+      0.93,
+      0.93
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "8:2",
+    "Model": "SVM + IG",
+    "CV macro F1": 0.923578,
+    "Test accuracy": 0.9274292742927429,
+    "Test macro F1": 0.9271537460381583,
+    "Test weighted F1": 0.9275229538993016,
+    "Waktu proses (detik)": 2500.881658,
+    "Best parameters": {
+      "ig__k": 3000,
+      "model__C": 1,
+      "model__class_weight": null,
+      "model__dual": "auto",
+      "tfidf__ngram_range": [
+        1,
+        1
+      ]
+    },
+    "Confusion matrix": [
+      [
+        402,
+        38
+      ],
+      [
+        21,
+        352
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.950354609929078,
+        "recall": 0.9136363636363637,
+        "f1-score": 0.9316338354577057,
+        "support": 440.0
+      },
+      "positive": {
+        "precision": 0.9025641025641026,
+        "recall": 0.9436997319034852,
+        "f1-score": 0.9226736566186108,
+        "support": 373.0
+      },
+      "accuracy": 0.9274292742927429,
+      "macro avg": {
+        "precision": 0.9264593562465904,
+        "recall": 0.9286680477699245,
+        "f1-score": 0.9271537460381583,
+        "support": 813.0
+      },
+      "weighted avg": {
+        "precision": 0.9284285837948395,
+        "recall": 0.9274292742927429,
+        "f1-score": 0.9275229538993016,
+        "support": 813.0
+      }
+    },
+    "Training size": 3248,
+    "Testing size": 813,
+    "TF-IDF features": 2609,
+    "Selected features": 2609,
+    "CV fold scores": [
+      0.91,
+      0.92,
+      0.92,
+      0.92,
+      0.94
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "8:2",
+    "Model": "SVM tanpa IG",
+    "CV macro F1": 0.948608,
+    "Test accuracy": 0.964329643296433,
+    "Test macro F1": 0.9641209815484116,
+    "Test weighted F1": 0.9643464708567572,
+    "Waktu proses (detik)": 5.798345,
+    "Best parameters": {
+      "model__C": 1,
+      "model__class_weight": "balanced",
+      "model__dual": "auto",
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        423,
+        17
+      ],
+      [
+        12,
+        361
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.9724137931034482,
+        "recall": 0.9613636363636363,
+        "f1-score": 0.9668571428571429,
+        "support": 440.0
+      },
+      "positive": {
+        "precision": 0.955026455026455,
+        "recall": 0.967828418230563,
+        "f1-score": 0.9613848202396804,
+        "support": 373.0
+      },
+      "accuracy": 0.964329643296433,
+      "macro avg": {
+        "precision": 0.9637201240649516,
+        "recall": 0.9645960272970997,
+        "f1-score": 0.9641209815484116,
+        "support": 813.0
+      },
+      "weighted avg": {
+        "precision": 0.9644365764949383,
+        "recall": 0.964329643296433,
+        "f1-score": 0.9643464708567572,
+        "support": 813.0
+      }
+    },
+    "Training size": 3248,
+    "Testing size": 813,
+    "TF-IDF features": 7394,
+    "Selected features": 7394,
+    "CV fold scores": [
+      0.94,
+      0.95,
+      0.95,
+      0.94,
+      0.95
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "8:2",
+    "Model": "CNB + IG",
+    "CV macro F1": 0.911612,
+    "Test accuracy": 0.922509225092251,
+    "Test macro F1": 0.921547814339477,
+    "Test weighted F1": 0.9222635312332086,
+    "Waktu proses (detik)": 6678.820488,
+    "Best parameters": {
+      "ig__k": 3000,
+      "model__alpha": 0.1,
+      "model__fit_prior": true,
+      "model__norm": false,
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        420,
+        20
+      ],
+      [
+        43,
+        330
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.9071274298056156,
+        "recall": 0.9545454545454546,
+        "f1-score": 0.9302325581395349,
+        "support": 440.0
+      },
+      "positive": {
+        "precision": 0.9428571428571428,
+        "recall": 0.8847184986595175,
+        "f1-score": 0.9128630705394191,
+        "support": 373.0
+      },
+      "accuracy": 0.922509225092251,
+      "macro avg": {
+        "precision": 0.9249922863313792,
+        "recall": 0.9196319766024861,
+        "f1-score": 0.921547814339477,
+        "support": 813.0
+      },
+      "weighted avg": {
+        "precision": 0.9235200287825154,
+        "recall": 0.922509225092251,
+        "f1-score": 0.9222635312332086,
+        "support": 813.0
+      }
+    },
+    "Training size": 3248,
+    "Testing size": 813,
+    "TF-IDF features": 7394,
+    "Selected features": 3000,
+    "CV fold scores": [
+      0.9,
+      0.9,
+      0.92,
+      0.92,
+      0.92
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "8:2",
+    "Model": "CNB tanpa IG",
+    "CV macro F1": 0.930431,
+    "Test accuracy": 0.942189421894219,
+    "Test macro F1": 0.9413719614639289,
+    "Test weighted F1": 0.9419424807225687,
+    "Waktu proses (detik)": 13.194199,
+    "Best parameters": {
+      "model__alpha": 0.1,
+      "model__fit_prior": true,
+      "model__norm": true,
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        431,
+        9
+      ],
+      [
+        38,
+        335
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.9189765458422174,
+        "recall": 0.9795454545454545,
+        "f1-score": 0.9482948294829483,
+        "support": 440.0
+      },
+      "positive": {
+        "precision": 0.9738372093023255,
+        "recall": 0.8981233243967829,
+        "f1-score": 0.9344490934449093,
+        "support": 373.0
+      },
+      "accuracy": 0.942189421894219,
+      "macro avg": {
+        "precision": 0.9464068775722715,
+        "recall": 0.9388343894711186,
+        "f1-score": 0.9413719614639289,
+        "support": 813.0
+      },
+      "weighted avg": {
+        "precision": 0.9441463213288352,
+        "recall": 0.942189421894219,
+        "f1-score": 0.9419424807225687,
+        "support": 813.0
+      }
+    },
+    "Training size": 3248,
+    "Testing size": 813,
+    "TF-IDF features": 7394,
+    "Selected features": 7394,
+    "CV fold scores": [
+      0.93,
+      0.93,
+      0.93,
+      0.93,
+      0.94
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "9:1",
+    "Model": "SVM + IG",
+    "CV macro F1": 0.927909,
+    "Test accuracy": 0.9434889434889435,
+    "Test macro F1": 0.94329175576866,
+    "Test weighted F1": 0.9435628888840498,
+    "Waktu proses (detik)": 2958.230042,
+    "Best parameters": {
+      "ig__k": 3000,
+      "model__C": 1,
+      "model__class_weight": null,
+      "model__dual": "auto",
+      "tfidf__ngram_range": [
+        1,
+        1
+      ]
+    },
+    "Confusion matrix": [
+      [
+        204,
+        16
+      ],
+      [
+        7,
+        180
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.966824644549763,
+        "recall": 0.9272727272727272,
+        "f1-score": 0.9466357308584686,
+        "support": 220.0
+      },
+      "positive": {
+        "precision": 0.9183673469387755,
+        "recall": 0.9625668449197861,
+        "f1-score": 0.9399477806788512,
+        "support": 187.0
+      },
+      "accuracy": 0.9434889434889435,
+      "macro avg": {
+        "precision": 0.9425959957442693,
+        "recall": 0.9449197860962566,
+        "f1-score": 0.94329175576866,
+        "support": 407.0
+      },
+      "weighted avg": {
+        "precision": 0.9445604807825525,
+        "recall": 0.9434889434889435,
+        "f1-score": 0.9435628888840498,
+        "support": 407.0
+      }
+    },
+    "Training size": 3654,
+    "Testing size": 407,
+    "TF-IDF features": 2788,
+    "Selected features": 2788,
+    "CV fold scores": [
+      0.92,
+      0.91,
+      0.94,
+      0.93,
+      0.95
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "9:1",
+    "Model": "SVM tanpa IG",
+    "CV macro F1": 0.959248,
+    "Test accuracy": 0.972972972972973,
+    "Test macro F1": 0.972844448488157,
+    "Test weighted F1": 0.972995923773833,
+    "Waktu proses (detik)": 6.441673,
+    "Best parameters": {
+      "model__C": 1,
+      "model__class_weight": "balanced",
+      "model__dual": "auto",
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        212,
+        8
+      ],
+      [
+        3,
+        184
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.986046511627907,
+        "recall": 0.9636363636363636,
+        "f1-score": 0.9747126436781609,
+        "support": 220.0
+      },
+      "positive": {
+        "precision": 0.9583333333333334,
+        "recall": 0.983957219251337,
+        "f1-score": 0.9709762532981531,
+        "support": 187.0
+      },
+      "accuracy": 0.972972972972973,
+      "macro avg": {
+        "precision": 0.9721899224806202,
+        "recall": 0.9737967914438503,
+        "f1-score": 0.972844448488157,
+        "support": 407.0
+      },
+      "weighted avg": {
+        "precision": 0.9733134297087787,
+        "recall": 0.972972972972973,
+        "f1-score": 0.972995923773833,
+        "support": 407.0
+      }
+    },
+    "Training size": 3654,
+    "Testing size": 407,
+    "TF-IDF features": 8186,
+    "Selected features": 8186,
+    "CV fold scores": [
+      0.95,
+      0.96,
+      0.96,
+      0.97,
+      0.97
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "9:1",
+    "Model": "CNB + IG",
+    "CV macro F1": 0.916489,
+    "Test accuracy": 0.9312039312039312,
+    "Test macro F1": 0.9302741067058248,
+    "Test weighted F1": 0.9309269622044952,
+    "Waktu proses (detik)": 7817.8089,
+    "Best parameters": {
+      "ig__k": 3000,
+      "model__alpha": 1.0,
+      "model__fit_prior": true,
+      "model__norm": false,
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        213,
+        7
+      ],
+      [
+        21,
+        166
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.9102564102564102,
+        "recall": 0.9681818181818181,
+        "f1-score": 0.9383259911894273,
+        "support": 220.0
+      },
+      "positive": {
+        "precision": 0.9595375722543352,
+        "recall": 0.8877005347593583,
+        "f1-score": 0.9222222222222223,
+        "support": 187.0
+      },
+      "accuracy": 0.9312039312039312,
+      "macro avg": {
+        "precision": 0.9348969912553727,
+        "recall": 0.9279411764705883,
+        "f1-score": 0.9302741067058248,
+        "support": 407.0
+      },
+      "weighted avg": {
+        "precision": 0.9328991063095108,
+        "recall": 0.9312039312039312,
+        "f1-score": 0.9309269622044952,
+        "support": 407.0
+      }
+    },
+    "Training size": 3654,
+    "Testing size": 407,
+    "TF-IDF features": 8186,
+    "Selected features": 3000,
+    "CV fold scores": [
+      0.9,
+      0.92,
+      0.92,
+      0.91,
+      0.93
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  },
+  {
+    "Rasio train:test": "9:1",
+    "Model": "CNB tanpa IG",
+    "CV macro F1": 0.932704,
+    "Test accuracy": 0.9508599508599509,
+    "Test macro F1": 0.9503052503052503,
+    "Test weighted F1": 0.9507309507309507,
+    "Waktu proses (detik)": 14.774097,
+    "Best parameters": {
+      "model__alpha": 1.0,
+      "model__fit_prior": true,
+      "model__norm": false,
+      "tfidf__ngram_range": [
+        1,
+        2
+      ]
+    },
+    "Confusion matrix": [
+      [
+        215,
+        5
+      ],
+      [
+        15,
+        172
+      ]
+    ],
+    "Confusion matrix labels": [
+      "negative",
+      "positive"
+    ],
+    "Classification report": {
+      "negative": {
+        "precision": 0.9347826086956522,
+        "recall": 0.9772727272727273,
+        "f1-score": 0.9555555555555556,
+        "support": 220.0
+      },
+      "positive": {
+        "precision": 0.9717514124293786,
+        "recall": 0.9197860962566845,
+        "f1-score": 0.945054945054945,
+        "support": 187.0
+      },
+      "accuracy": 0.9508599508599509,
+      "macro avg": {
+        "precision": 0.9532670105625154,
+        "recall": 0.9485294117647058,
+        "f1-score": 0.9503052503052503,
+        "support": 407.0
+      },
+      "weighted avg": {
+        "precision": 0.9517682752760129,
+        "recall": 0.9508599508599509,
+        "f1-score": 0.9507309507309507,
+        "support": 407.0
+      }
+    },
+    "Training size": 3654,
+    "Testing size": 407,
+    "TF-IDF features": 8186,
+    "Selected features": 8186,
+    "CV fold scores": [
+      0.92,
+      0.93,
+      0.94,
+      0.94,
+      0.94
+    ],
+    "CV fold scores precision": 2,
+    "CV fold scores source": "Rounded labels transcribed from supplied Macro F1 per Fold chart"
+  }
+]

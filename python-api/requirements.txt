@@ -1,0 +1,22 @@
+
+# Machine Learning
+scikit-learn==1.5.1
+joblib==1.4.2
+
+# Data Processing
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+
+# Natural Language Processing
+nltk==3.9.1
+Sastrawi==1.0.1
+regex==2024.9.11
+
+# Utilities
+tqdm==4.66.5
+
+# REST API
+fastapi
+uvicorn[standard]
+python-multipart

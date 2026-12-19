@@ -1,0 +1,106 @@
+
+services:
+
+  app:
+    build:
+      context: ./docker/php
+      dockerfile: Dockerfile
+
+    container_name: sentapera_app
+
+    ports:
+      - "${APP_PORT}:80"
+
+    volumes:
+      - ./laravel:/var/www/html
+
+    depends_on:
+      db:
+        condition: service_healthy
+      api:
+        condition: service_started
+
+    restart: unless-stopped
+
+    networks:
+      - sentapera_network
+
+
+  api:
+    build:
+      context: ./python-api
+      dockerfile: Dockerfile
+
+    container_name: sentapera_api
+
+    ports:
+      - "127.0.0.1:${API_PORT}:8000"
+
+    restart: unless-stopped
+
+    networks:
+      - sentapera_network
+
+
+  db:
+    image: mysql:8.4
+
+    container_name: sentapera_db
+
+    environment:
+      MYSQL_DATABASE: ${DB_DATABASE}
+      MYSQL_USER: ${DB_USERNAME}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+
+    ports:
+      - "127.0.0.1:${DB_PORT}:3306"
+
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - mysqladmin ping -h localhost --silent
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+
+    restart: unless-stopped
+
+    networks:
+      - sentapera_network
+
+
+  phpmyadmin:
+    image: phpmyadmin:5.2
+
+    container_name: sentapera_phpmyadmin
+
+    environment:
+      PMA_HOST: db
+      PMA_PORT: 3306
+      UPLOAD_LIMIT: 100M
+
+    ports:
+      - "127.0.0.1:${PMA_PORT}:80"
+
+    depends_on:
+      db:
+        condition: service_healthy
+
+    restart: unless-stopped
+
+    networks:
+      - sentapera_network
+
+
+networks:
+  sentapera_network:
+    driver: bridge
+
+
+volumes:
+  mysql_data:
